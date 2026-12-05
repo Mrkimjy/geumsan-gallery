@@ -1,17 +1,8 @@
 {
- "updated": "2026.12.04 20:27",
+ "updated": "2026.12.05 13:07",
  "HR": [
   {
    "emoji": "👥",
-   "source": "동아일보",
-   "headline": "MZ노조, 정년연장 추진에 “청년대책 없어” 반발",
-   "summary": "동아일보 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.04",
-   "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44c29YYzE3NmgtckpkTkJYY1JWNmc3QlBVR0d2eEhxRVB3bGxHRURidUtUNE5lSEs1S3p0d1gwR0VFM1hxRU5RMmxZNHRsRVVSaW9TYzdYWlVwQzhhSnpBcTNqRVRlZENsUklqeUFlOWwzQTU3emfSAWZBVV95cUxQSnlUZGpsQVl0QVRhclRjYzRrYkZVWGRPbnd5TkZVTDU1TmZJa0xjczNCMGpOQ0tHVW5JdG40Y251Njk3cHhSN2E3d3pBR1hwNEtITlBiU3oxYU43RHhyVFQ1X091T3c?oc=5"
-  },
-  {
-   "emoji": "🤝",
    "source": "노컷뉴스",
    "headline": "'73년생 65세 정년' 연내 추진…'세대 갈등' 프레임 숙제",
    "summary": "노컷뉴스 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
@@ -20,13 +11,22 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcXpIelFoLUdUWE5VbGZEcDRUNkRNMVIyU3I4U1phREpCV2JNS2hpNGxFVXowcmRfNmJkZGR4ajZaMVFQX2U4YzVtUDBJZ1ZYeUE?oc=5"
   },
   {
-   "emoji": "🎓",
+   "emoji": "🤝",
    "source": "대한경제",
    "headline": "화성도시공사, 성평등 조직문화·관리자 리더십 맞춤형 교육 실시",
    "summary": "대한경제 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
    "date": "2026.12.01",
    "isNew": false,
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yUVJQenhwdTAzTVpLUmtVbUxUT1ltZzJrek1NQU5UMXRVdHdaNzJBZ28yYUlJV0ZsNmVjTklxLWMxOVRvd3lJel9KNFNlem9od1pyZkQtQWhqc1IwU201NDZzM2Q5UkpqejQwdEp3LUtZMms?oc=5"
+  },
+  {
+   "emoji": "🎓",
+   "source": "잡포스트",
+   "headline": "경상북도 사회복지인 인권센터, 근무환경과 조직문화 개선 토론회 개최",
+   "summary": "잡포스트 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.05",
+   "isNew": true,
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2M0tKQ1N5Q1JfaEkteGRHclMxcEY5UkhDMUJKSVJwWk9KM1FGbTlfYXVvNkxpR0VsTG9wd0xOOGZkTDVsakFPLTUxUTREQV9TX3ZEclpDd2pvdUFLM21RX2d2MVBlbks4bkQtM2d4MmpSQdIBckFVX3lxTFB2M0tKQ1N5Q1JfaEkteGRHclMxcEY5UkhDMUJKSVJwWk9KM1FGbTlfYXVvNkxpR0VsTG9wd0xOOGZkTDVsakFPLTUxUTREQV9TX3ZEclpDd2pvdUFLM21RX2d2MVBlbks4bkQtM2d4MmpSQQ?oc=5"
   }
  ],
  "Tire": [
@@ -45,7 +45,7 @@
    "headline": "[CAR 브리프] 금호타이어ㆍ에스오에스랩ㆍ리본카ㆍ서울로보틱스ㆍ벤츠ㆍ볼보ㆍBYDㆍ지커ㆍJLRㆍ마세라티ㆍ휴맥…",
    "summary": "대한경제 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
    "date": "2026.12.03",
-   "isNew": true,
+   "isNew": false,
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92VGhRaVFvX3lUVXdsQmtkUl8zR2VRcHoxaUpmbVp6eHJydFBidmdqVFQ2cWYwZHdqWFByUkd1Qk1fbXNYaGpiNl92T25IN05LVk9HNU9HYmo3OW5IWEVQdUQ3MldWWmpDVW1EUmRENnYzaE0?oc=5"
   },
   {
@@ -70,21 +70,21 @@
   },
   {
    "emoji": "💰",
+   "source": "Chosunbiz",
+   "headline": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
+   "summary": "Chosunbiz 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.05",
+   "isNew": true,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDBXb3U4VHFLNXBoSmVELXVhTHl4YnZtenJqWnVYSW03X29nc3pGNTlRSWsyUlVOZ0N2UnVjRXBSc0k1N1dPVDRFeUI4RnZuRnZTalJQd3F1WkdLVFA3cU16TW1UQzcxZlUzQmswNnhIZ2pXQ1M2LUt2NW9sZjhpV9IBlAFBVV95cUxNcVNWeC1rcC10Qk9Za2JnWi1iUy1nbnhxelVDX2pGa0tTUHZja3Rud0d1RkFGaVMyMDVpMWVzMEFnbGFHcWFjZGQ4ZlhfZWt6VWFHMlFkZktVVFJraHV6eVhnN190a3pCSGJBdnRqbkdKS2ZqSy1LWkZiQUNPbGtCRWdRN2UyU2l5V202cWMtYXFRc2VT?oc=5"
+  },
+  {
+   "emoji": "🏦",
    "source": "매일경제",
    "headline": "저신용자엔 금리인하, 고신용자는 마통…신협 ‘3저 대출’ 출시",
    "summary": "저소득자 금리 부담 덜어주고 중신용자에겐 대출한도 우대신협이 중저신용자부터 우량신용자까지 신용도별 맞춤 신용대출 상품 3종을 새롭게 출시했다. 중저신용자를 대상으로는 금리 감면 ..",
    "date": "2026.12.04",
    "isNew": true,
    "url": "https://www.mk.co.kr/news/economy/12226033"
-  },
-  {
-   "emoji": "🏦",
-   "source": "연합뉴스",
-   "headline": "우리금융, 3천500억원 규모 글로벌 사모대출 펀드 2호 조성",
-   "summary": "우리금융그룹은 우리은행과 우리PE자산운용이 프랑스 글로벌 투자은행 나틱시스(Natixis CIB)와 2억5천만...",
-   "date": "2026.12.04",
-   "isNew": true,
-   "url": "https://www.yna.co.kr/view/AKR20261204058200002"
   }
  ]
 }
