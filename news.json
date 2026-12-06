@@ -1,8 +1,17 @@
 {
- "updated": "2026.12.05 13:07",
+ "updated": "2026.12.06 12:43",
  "HR": [
   {
    "emoji": "👥",
+   "source": "문화일보",
+   "headline": "“대기업·노조만 배 불리나” vs “노후 공백 막아야”… ‘65세 정년연장법’ 양극화·세대 갈등 본격화",
+   "summary": "문화일보 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.06",
+   "isNew": true,
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sRTJROU95Q1dXVC15MHRlY0ZtWUdLbkhlbm93Y05IU0VWc2gyeWc0Y0ZFY2U0b21TZjFzMWZtV1d5OXBfeDQwNGdhUjhpRUJf?oc=5"
+  },
+  {
+   "emoji": "🤝",
    "source": "노컷뉴스",
    "headline": "'73년생 65세 정년' 연내 추진…'세대 갈등' 프레임 숙제",
    "summary": "노컷뉴스 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
@@ -11,22 +20,13 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BcXpIelFoLUdUWE5VbGZEcDRUNkRNMVIyU3I4U1phREpCV2JNS2hpNGxFVXowcmRfNmJkZGR4ajZaMVFQX2U4YzVtUDBJZ1ZYeUE?oc=5"
   },
   {
-   "emoji": "🤝",
-   "source": "대한경제",
-   "headline": "화성도시공사, 성평등 조직문화·관리자 리더십 맞춤형 교육 실시",
-   "summary": "대한경제 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.01",
-   "isNew": false,
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yUVJQenhwdTAzTVpLUmtVbUxUT1ltZzJrek1NQU5UMXRVdHdaNzJBZ28yYUlJV0ZsNmVjTklxLWMxOVRvd3lJel9KNFNlem9od1pyZkQtQWhqc1IwU201NDZzM2Q5UkpqejQwdEp3LUtZMms?oc=5"
-  },
-  {
    "emoji": "🎓",
-   "source": "잡포스트",
-   "headline": "경상북도 사회복지인 인권센터, 근무환경과 조직문화 개선 토론회 개최",
-   "summary": "잡포스트 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.05",
+   "source": "헤럴드경제",
+   "headline": "서울시, 국장급 승진 인사 기준은?…“업무성과·리더십 고려” [종합]",
+   "summary": "헤럴드경제 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.06",
    "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2M0tKQ1N5Q1JfaEkteGRHclMxcEY5UkhDMUJKSVJwWk9KM1FGbTlfYXVvNkxpR0VsTG9wd0xOOGZkTDVsakFPLTUxUTREQV9TX3ZEclpDd2pvdUFLM21RX2d2MVBlbks4bkQtM2d4MmpSQdIBckFVX3lxTFB2M0tKQ1N5Q1JfaEkteGRHclMxcEY5UkhDMUJKSVJwWk9KM1FGbTlfYXVvNkxpR0VsTG9wd0xOOGZkTDVsakFPLTUxUTREQV9TX3ZEclpDd2pvdUFLM21RX2d2MVBlbks4bkQtM2d4MmpSQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQVpOczY3emF2dEVVcEJtNGdBS3p5U3I0LUdGMjQzOEt1clpMQkZrN0VmZFV0QUU1NHlBTVFhOUVOR2Z0MUI1NFlUVzN4Q3FWUFphMDNB?oc=5"
   }
  ],
  "Tire": [
@@ -36,7 +36,7 @@
    "headline": "\"전기차부터 로보택시까지\"…한국타이어, 미래 먹거리 넓힌다",
    "summary": "지피코리아 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
    "date": "2026.12.04",
-   "isNew": true,
+   "isNew": false,
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NTzV6dXdscVdwNGMyVS1qMDJscjlENE9PcFg0OVUxUk9nSWRPSVh6N0hiRGNWSHVadDR0b3lNOTNmZG9mMWlwQmhQTEpTR0x3SzVOMHRZNU1mc192NDg0Wi1HeXB5bUZYWVE?oc=5"
   },
   {
@@ -61,30 +61,30 @@
  "Econ": [
   {
    "emoji": "📈",
-   "source": "매일경제",
-   "headline": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
-   "summary": "미국과 일본 증시에서 반도체 레버리지·테마 상장지수펀드(ETF)가 연이어 출시되며 삼성전자·SK하이닉스 등 국내 증시와의 접점이 커지고 있다. 이에 해외 자금이 국내로 들어오는 통..",
-   "date": "2026.12.04",
+   "source": "https://www.theconne…",
+   "headline": "[위클리 재테크 레터] 서울 아파트 95주 만에 하락, 코스피는 하루 5% 급락…AI주·빚투·대출 점검…",
+   "summary": "https://www.theconnectmoney.com/ 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.06",
    "isNew": true,
-   "url": "https://www.mk.co.kr/news/stock/12226400"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5paUhOdXJQV2pJNDc1aDltSkRPWktRaXdHNFZqSTRqTTRFdS1UY014ZnhKM2dJWElHUUxJbHVLZnBaS2lVN1N5S1BERnVJSzdjMzBQaUdlZlFCZW53TXlNYg?oc=5"
   },
   {
    "emoji": "💰",
-   "source": "Chosunbiz",
-   "headline": "금리 매력 낮아진 상호금융… 내년엔 절세 혜택마저 줄어",
-   "summary": "Chosunbiz 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.05",
+   "source": "연합뉴스",
+   "headline": "증시 안정·개혁 투트랙 본격화…증안펀드 출자사 규제완화 고심",
+   "summary": "금융당국이 증시 긴급 수혈에 대비한 증권시장안정펀드(증안펀드) 초기 재원을 확보하고 중장기 체질 개선을...",
+   "date": "2026.12.06",
    "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDBXb3U4VHFLNXBoSmVELXVhTHl4YnZtenJqWnVYSW03X29nc3pGNTlRSWsyUlVOZ0N2UnVjRXBSc0k1N1dPVDRFeUI4RnZuRnZTalJQd3F1WkdLVFA3cU16TW1UQzcxZlUzQmswNnhIZ2pXQ1M2LUt2NW9sZjhpV9IBlAFBVV95cUxNcVNWeC1rcC10Qk9Za2JnWi1iUy1nbnhxelVDX2pGa0tTUHZja3Rud0d1RkFGaVMyMDVpMWVzMEFnbGFHcWFjZGQ4ZlhfZWt6VWFHMlFkZktVVFJraHV6eVhnN190a3pCSGJBdnRqbkdKS2ZqSy1LWkZiQUNPbGtCRWdRN2UyU2l5V202cWMtYXFRc2VT?oc=5"
+   "url": "https://www.yna.co.kr/view/AKR20261205047900002"
   },
   {
    "emoji": "🏦",
-   "source": "매일경제",
-   "headline": "저신용자엔 금리인하, 고신용자는 마통…신협 ‘3저 대출’ 출시",
-   "summary": "저소득자 금리 부담 덜어주고 중신용자에겐 대출한도 우대신협이 중저신용자부터 우량신용자까지 신용도별 맞춤 신용대출 상품 3종을 새롭게 출시했다. 중저신용자를 대상으로는 금리 감면 ..",
-   "date": "2026.12.04",
+   "source": "산경투데이",
+   "headline": "코스피 반등에 파킹형 ETF 자금 이탈…급락장에 다시 안전자산 선호",
+   "summary": "산경투데이 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.06",
    "isNew": true,
-   "url": "https://www.mk.co.kr/news/economy/12226033"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xajF1cUdGcjZrVDFMTnM2eGVENEMzYUtTOFlLV3ludU5IN2pJOGFxN1ZpSWJmN2hFNEJtWWcycXI4NEJSZHVES0ZJQ2FKR2lNOF9HaHNJQUFwSnJMWkwtTDlwTGJPaXpiQkFaYVdycGzSAXRBVV95cUxNTVd6M3kyUFdFa3FxNjc3Y254aXhfck9mX1c2OVlIM2pkTGtsSzl0T0kybXBiNllyRGRsSER0OHlCVE1WWUI0aHpIWDk0Y0o2XzRCUzkza0NyMjFkV1lUWms3XzE4UUgzVmMzTmxvQU4xaUo3Tg?oc=5"
   }
  ]
 }
