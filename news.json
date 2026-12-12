@@ -1,5 +1,5 @@
 {
- "updated": "2026.12.11 20:56",
+ "updated": "2026.12.12 21:12",
  "HR": [
   {
    "emoji": "👥",
@@ -16,7 +16,7 @@
    "headline": "엔비디아 복지·보상·조직문화 해부, 직원을 붙잡는 3가지 비결 | 글로벌 HR 트렌드",
    "summary": "오픈애즈 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
    "date": "2026.12.11",
-   "isNew": true,
+   "isNew": false,
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oR1FFQ01jckdwTERfSHlEWF90Wk14OW1CNEZtYjhBWWlObHpDVEM0VjY4UUxHVGltQVN2UlMyRmYtSHluQU1Qa3d5OVh3eU95ZWQ2cmxiM1BEMjZHRmFwNklXWUtZVTlhM1l0Tzl3?oc=5"
   },
   {
@@ -25,22 +25,13 @@
    "headline": "이 대통령 “정년연장 논의, 청년 목소리 충분히 반영해야”⋯ 청년 실업률 높은 상황서 ‘세대갈등’…",
    "summary": "메트로신문 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
    "date": "2026.12.10",
-   "isNew": true,
+   "isNew": false,
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jOTNYek05My1EaUFHT3JqRWc1OWpsNWd3LWd1d0NaeEYzRENjVWpubEpNNnVpcFhOcHBXTmNoTVA4N2JOVUczakc2TkhVSWRNMEdieEdJbnplUUw4LVh0cQ?oc=5"
   }
  ],
  "Tire": [
   {
    "emoji": "🛞",
-   "source": "폴리뉴스 Polinews",
-   "headline": "한국타이어·금호타이어, 전기차 타이어 시장 공략···기술 경쟁서 공급망 확보로",
-   "summary": "폴리뉴스 Polinews 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.11",
-   "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4NTNqMjdIT29ZOHB3Yi1UaHVqcXNLeElaOUVJclNDdWdBZTk0TVNyd3ZTTjhUaHNXejhGYjJwbDk1UGZsd2tfUkI0aXpmR1UzSE1ucU53N21MRFRyLUNDVm5YZHB0TFg0SkhGNnhR?oc=5"
-  },
-  {
-   "emoji": "🚗",
    "source": "시장경제신문",
    "headline": "현대차 넥쏘, 수소 한 번 충전해 1468.950km... 한국타이어, 디지털 광고대상 금상…",
    "summary": "시장경제신문 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
@@ -49,42 +40,51 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ZTQ3R2pKLUJnRWNTT3dabmV2ckVxYmU3eXZZNUdMd3ZmM1ZSVGFsZE0xUWFJNTY4NndtY3BFczBCYkkwWFY1THBUbVZ4STBIbFFnQkN5aFdqMFBqWnNQMm9TNkpBbWJmX0o0V2VRbGU?oc=5"
   },
   {
+   "emoji": "🚗",
+   "source": "폴리뉴스 Polinews",
+   "headline": "한국타이어·금호타이어, 전기차 타이어 시장 공략···기술 경쟁서 공급망 확보로",
+   "summary": "폴리뉴스 Polinews 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.11",
+   "isNew": true,
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4NTNqMjdIT29ZOHB3Yi1UaHVqcXNLeElaOUVJclNDdWdBZTk0TVNyd3ZTTjhUaHNXejhGYjJwbDk1UGZsd2tfUkI0aXpmR1UzSE1ucU53N21MRFRyLUNDVm5YZHB0TFg0SkhGNnhR?oc=5"
+  },
+  {
    "emoji": "🏭",
-   "source": "위클리오늘",
-   "headline": "[자동차업계 동향] 기아ㆍKGMㆍ한국타이어 (12.08)",
-   "summary": "위클리오늘 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.08",
+   "source": "오토뷰",
+   "headline": "한국타이어 ‘드라이브’, 하이브리드 피트니스 레이스 ‘스키드 레이스’ 후원",
+   "summary": "오토뷰 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.10",
    "isNew": false,
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5OGs0c3BrNEV0NFozR3dJZHlZNEtRZDFuTmtTOXRfdWp0a1ZELXl0cXppUkZSMEpiNEJ4OXdVUkF5aEpKLVJFdW91VGVaRmdwM1owajk0U0NBSERjVENRY2RhUzRrU0FLcEJFQVNR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QLWJFbkh4TERPTE1DRjVBNGZoUlZ5VTZ0aEE1UDhQQTBKT1liVEhraXRUaGtoWmt3VHhBUlpIbTBCUFBvd2ZoZV9RRWF1VVN2NjB6S0NCNUZTZDRf?oc=5"
   }
  ],
  "Econ": [
   {
    "emoji": "📈",
-   "source": "서울경제",
-   "headline": "美 금리인상에 부동산株 뒷걸음…한화리츠 5%↓[코주부]",
-   "summary": "서울경제 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.11",
+   "source": "데일리안",
+   "headline": "\"주식·부동산 다음은 국채?\"…일본이 그리는 토큰화 금융시장은",
+   "summary": "데일리안 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.12",
    "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vXzFUYVNwaURBMGFRdzR4Q0tTQTRlbEZ5S3B2ZkN0MXBvTGQ2d1d6YzlHZ3VkeUw3ZkdiOGVtYmVfRW9LSFNOTXNOSVBoMzVONXfSAVNBVV95cUxNYTducHl0RFl3NDVqQk5zVGIxTGVRUERlNHg3VmZHTkdqT2NzU0FoR1B6RjU5M0x3TFdNaV8xWXkybUk1S1FWcmc5OFVBd3BqRDNIRQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcTZFZFNTZG5reHdfYXRDT29fMEdGbkpyRWF4REpCRWp4aFZZV1UwbUZMS29HMGpJUUtvRmtZRFJZU3k5NHd2RlJZRVFZTzlNVkg3VkJMV0U0azl6MFNBb2daMm1JMmJvTHBjWXB1MTFCZzc1VFNGeXEtOUd5bkZlN0ZVMHBkX0ZqWWg1aXNMSDFFa29hSXBHYVltSmVRU0Ffa2Rzam4xckVmaDYwRmIyeS1DWl80S3ljOFltVHVkczVmOW9HWGtIUU1xdUpWVWYxdDVkUHdvbzRJaWxscnNSal9NVFZkYnkzWFZ5UUotRm9NX1gyOE5lN3RYMlVmVGNlOWlWb2xTcDE3bzFnQVUwYm5IUXp4YkFYUTMxQTNFUTRaaDg?oc=5"
   },
   {
    "emoji": "💰",
-   "source": "인베스트조선",
-   "headline": "증권사 해외부동산 투자 잔액 7.3조…만기 펀드 손실이 연말 실적 변수",
-   "summary": "인베스트조선 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
-   "date": "2026.12.11",
+   "source": "머니투데이",
+   "headline": "\"부동산 쏠림\" 이유 있네…투자수익 서울부동산 연 12%·코스피 7%",
+   "summary": "머니투데이 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.12",
    "isNew": true,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGRGcjJYdjZBa1h2d1hLR0J4QU9SUzFRdXpZVUJ2QW1GSURXcGY0cTlLd01FNmFOR09wdDJyamdNMWhJM0prT3BaTFcwUzdoMEZtbllaNmtPcFRhOFloQURHdVBTREFXUUNsUmhSSnc2OG9zQUV4dURIc0pzQ19BTXlYZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRWVnUm9LZW0wdlV6S1o3cXV1ZVNRaDFOUFJ1U0l6ZmtHbmpNcFdEbXpGOXYtYnNyaFU4cndXVGd1Q2VvS2xRQ2poOHRPLXY5RTNoOURoOVBHbzBtOXo1SWg2cVNqdXpT0gFuQVVfeXFMT3JSdWVFWjN4SGRYNWRMYVlVWDB6SVZNemF0Sk1hMU5JMnpyUDZxVHdGSzRNN2FjQU1HQnpubnBvdGhjNW9ZdDg4YXdTclZMY3hmMk55V0lRQkJUNXc0TmJkMFFhU21EZzZwdlpVaVE?oc=5"
   },
   {
    "emoji": "🏦",
-   "source": "연합뉴스",
-   "headline": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
-   "summary": "우리은행이 연말까지 가계대출 중도상환수수료(중도상환해약금)를 전액 면제하고 주택담보대출과 전세자금대출 금리도 ...",
-   "date": "2026.12.11",
+   "source": "코리아리포트",
+   "headline": "코스피·회사채·AI 광통신 ETF 4종, 15일 상장",
+   "summary": "코리아리포트 보도. 카드를 눌러 원문에서 자세한 내용을 확인하세요.",
+   "date": "2026.12.12",
    "isNew": true,
-   "url": "https://www.yna.co.kr/view/AKR20261211129951002"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93UVNQNTZ3RzJDTWhwaGFGSWtmRWtTQy1pelQybkZSQ0NVV3NNdzhhRlhfQ3pUV3NIUmE5eXo5MXMtZkFGc1hqdl8tMEFJVXRDSDI0OWE0RkxPOWJXb1ZELVFEWnJPakJZbktIQWJsNzk?oc=5"
   }
  ]
 }
